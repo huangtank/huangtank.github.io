@@ -61,7 +61,7 @@ disableSitemap  = false
 
   [[params.social]]
     name = "email"
-    url  = "mailto:tank1114.huang@gmail.com"
+    url  = "mailto:me@huangtank.tw"
 
   [[params.social]]
     name = "github"
